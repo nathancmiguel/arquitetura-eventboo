@@ -9,6 +9,7 @@
     "dev": "bunx --bun vite dev --port 3000",
     "build": "bunx --bun vite build",
     "preview": "bunx --bun vite preview --port 3000",
+    "start": "bun --env-file .env .output/server/index.mjs",
     "test": "bun test",
     "typecheck": "bunx tsc --noEmit",
     "format": "biome format",
@@ -65,6 +66,7 @@
     "@types/react": "latest",
     "@types/react-dom": "latest",
     "@vitejs/plugin-react": "latest",
+    "nitro": "npm:nitro-nightly@^3.0.1-20261125-025754-925c1355",
     "typescript": "^6.0.3",
     "vite": "latest"
   }
