@@ -1,0 +1,16 @@
+node_modules
+.claude
+.output
+.git
+.github
+.DS_Store
+dist
+dist-ssr
+*.local
+.nitro
+.tanstack
+.wrangler
+.vinxi
+__unconfig*
+todos.json
+package-lock.json
