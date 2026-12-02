@@ -6,10 +6,10 @@
     "#/*": "./src/*"
   },
   "scripts": {
+    "start": "bun --env-file .env .output/server/index.mjs",
     "dev": "bunx --bun vite dev --port 3000",
     "build": "bunx --bun vite build",
     "preview": "bunx --bun vite preview --port 3000",
-    "start": "bun --env-file .env .output/server/index.mjs",
     "test": "bun test",
     "typecheck": "bunx tsc --noEmit",
     "format": "biome format",
